@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Manual Control</string>
+    <string name="symbol_hint">Hisse kodu (ör. AAPL)</string>
+    <string name="button_close_symbol">Seçili Hissede Sat</string>
+    <string name="button_close_all">Tüm Pozisyonları Kapat</string>
+    <string name="status_idle">Hazır</string>
+    <string name="status_loading">Komut gönderiliyor...</string>
+</resources>
